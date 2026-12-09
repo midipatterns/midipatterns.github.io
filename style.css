@@ -19,6 +19,7 @@
 	ul li {
 		float: left;
 		border-right: 1px solid #ffffff;
+		border-left: 1px solid #ffffff;
 	}
 	ul li a {
 		display: block;
@@ -33,9 +34,6 @@
 	}
 	ul li a.active {
 		color: purple;
-	}
-	ui li:last-child {
-		border-right: none;
 	}
 	body {
 		background-color: black;
