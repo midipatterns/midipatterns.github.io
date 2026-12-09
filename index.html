@@ -4,46 +4,25 @@
     <meta charset="utf-8">
     <title>Home</title>
     <style>
-	h1 {text-align: center}
-	p {text-align: center}
-	.sidebar {
-	margin: 0;
-	padding: 0;
-	width: 200px;
-	position: fixed;
-	height: 200%;
-	overflow: auto;
+	h1 {
+		text-align: center
+		color: white
 	}
-
-	.sidebar a {
-	color: black;
-	padding: 16px;
-	text-decoration: none
+	p {
+		text-align: center
+		color: white
 	}
-
-	.sidebar a.active {
-	color: purple;
-	}
-
-	.sidebar a:hover:not(.active) {
-	text-decoration: underline
-	font-style: italic
-	color: yellow;
-	}
-
-	div.content {
-	margin-left: 200px;
-	padding: 1px 16px;
-	height: 1000px;
-	}
+	ul {list-style-type: none}
 
 	</style>
   </head>
-  <body background-color="black">
-	  <h1>Hello! :^D</h1>
+  <body style="background-color:black">
+	  <h1 style="color:white">Hello! :^D</h1>
 	  <p>This is the landing page, look to your left to see the other pages.</p>
 	  <div class="sidebar">
-		<a class="landing" href="index.html">Landing</a>
+		<ul>
+			<li><a class="landing" href="index.html">Landing</a></li>
+		</ul>
 	</div>
   </body>
 </html>
