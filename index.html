@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <title>Home</title>
-    <link rel="icon" type="image/x-icon" href = "/images/image.gif">
+    <link rel="icon" type="image/gif" href = "/images/image.gif">
     <style>
 	h1 {
 		text-align: center;
@@ -17,15 +17,19 @@
 		list-style-type: none;
 		margin: 0;
 		padding: 0;
-		width: 10%;
-		background-color: #545454;
-		height: 100%;
-		position: fixed;
-		overflow: auto;
+		display: flex;
+		position: sticky;
+		overflow: hidden;
 	}
-	li a {
+	ul li {
+		float: left;
+		border-right: 5px solid;
+	}
+	ul li a {
 		display: block;
 		text-decoration: none;
+		color: white;
+		text-align: center;
 	}
 	li a:hover {
 		background-color: white;
