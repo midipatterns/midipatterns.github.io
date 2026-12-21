@@ -40,15 +40,14 @@
         background-repeat: repeat;
         width: 80%;
         height: 100%;
-        background-color: black;
         overflow: auto;
         margin: auto;
 	}
-    .text {
+    html, body {
+        height: 100%;   
+    }
+    .square {
         width: 80%;
         height: 100%;
         background-color: black;
-        overflow: auto;
-        margin: auto;
-        
     }
