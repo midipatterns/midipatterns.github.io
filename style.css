@@ -40,3 +40,10 @@
 		background-image: url("https://media1.tenor.com/m/RJpIicUa_W0AAAAC/stars-rainbow.gif");
         background-repeat: repeat;
 	}
+    .square {
+        height: 100%;
+        width: 77%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
