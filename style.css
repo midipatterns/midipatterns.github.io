@@ -5,6 +5,7 @@
 	p {
 		text-align: center;
 		color: white;
+        background-color: black
 	}
 	ul {
 		list-style-type: none;
@@ -33,8 +34,9 @@
 		text-decoration: underline;
 	}
 	ul li a.active {
-		color: purple;
+		color: #3C0182;
 	}
 	body {
-		background-color: black;
+		background-image: url('tenor.gif');
+        background-repeat: repeat;
 	}
