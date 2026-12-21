@@ -40,9 +40,10 @@
         background-repeat: repeat;
 	}
     .text {
-        width: 500px;
-        height: 100%;
+        width: 66%;
+        height: 5000px;
         background-color: black;
         overflow: auto;
+        margin: auto;
         
     }
