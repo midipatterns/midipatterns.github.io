@@ -38,13 +38,14 @@
 	body {
 		background-image: url("https://media1.tenor.com/m/RJpIicUa_W0AAAAC/stars-rainbow.gif");
         background-repeat: repeat;
+        width: 80%;
+        margin: auto;
 	}
     html, body {
         height: 100%;
-        width: 80%
+        width: 80%;
     }
     .square {
         height: 100%;
         background-color: black;
-        margin: auto;
     }
