@@ -40,8 +40,6 @@
         background-repeat: repeat;
         width: 80%;
         height: 100%;
-        overflow: auto;
-        margin: auto;
 	}
     html, body {
         height: 100%;   
