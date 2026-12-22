@@ -36,7 +36,7 @@
 		color: #3C0182;
 	}
 	body {
-		background-image: url("/images/42cf30375429d1b482f344bf0e93c667-787354242.gif");
+		background-image: url("/images/stars-204758395.gif");
         background-repeat: repeat;
         width: 80%;
         margin: auto;
@@ -49,4 +49,6 @@
     .square {
         height: 100%;
         background-color: black;
+        margin: auto;
+        text-align: center;
     }
