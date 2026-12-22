@@ -1,4 +1,20 @@
-	h1 {
+	body {
+		background-image: url("/images/stars-204758395.gif");
+        background-repeat: repeat;
+        width: 80%;
+        margin: auto;
+        text-align: center;
+	}
+    html, body {
+        height: 100%;
+    }
+    .square {
+        height: 100%;
+        background-color: black;
+        margin: auto;
+        text-align: center;
+    }
+    h1 {
 		text-align: center;
 		color: white;
 	}
@@ -35,19 +51,3 @@
 	ul li a.active {
 		color: #3C0182;
 	}
-	body {
-		background-image: url("/images/stars-204758395.gif");
-        background-repeat: repeat;
-        width: 80%;
-        margin: auto;
-        text-align: center;
-	}
-    html, body {
-        height: 100%;
-    }
-    .square {
-        height: 100%;
-        background-color: black;
-        margin: auto;
-        text-align: center;
-    }
