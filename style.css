@@ -8,7 +8,7 @@
     html, body {
         height: 100%;
     }
-    .square {
+    .background {
         height: 100%;
         background-color: black;
         margin: auto;
@@ -47,7 +47,8 @@
 		background-color: white;
 		color: black;
 		text-decoration: underline;
+        font-style: italic;
 	}
 	ul li a.active {
-		color: #3C0182;
+		background-color: #3C0182;
 	}
