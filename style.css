@@ -59,7 +59,7 @@
         background-color: black;
         top: 0;
         right: 0;
-        padding-top: 50px;
+        padding-top: 10px;
         z-index: 1;
         overflow-x: hidden;
     }
