@@ -22,7 +22,7 @@
 		text-align: center;
 		color: white;
 	}
-	ul {
+	.topbar ul {
 		list-style-type: none;
 		margin: 0;
 		padding: 0;
@@ -32,23 +32,44 @@
 		background-color: #0e0e0e;
 		justify-content: center;
 	}
-	ul li {
+	.topbar ul li {
 		float: left;
 		border-right: 1px solid #ffffff;
 		border-left: 1px solid #ffffff;
 	}
-	ul li a {
+	.topbar ul li a {
 		display: block;
 		text-decoration: none;
 		color: white;
 		text-align: center;
 	}
-	li a:hover {
+	.topbar li a:hover {
 		background-color: white;
 		color: black;
 		text-decoration: underline;
         font-style: italic;
 	}
-	ul li a.active {
+	.topbar ul li a.active {
 		background-color: #3C0182;
 	}
+    .sidebar {
+        height: 100%;
+        width: 25%;
+        position: fixed;
+        background-color: black;
+        top: 0;
+        right: 0;
+        padding-top: 50px;
+        z-index: 1;
+        overflow-x: hidden;
+    }
+    .sidebar a {
+        padding: 5px 10px;
+        text-decoration: none;
+        font-size: 50px;
+        color: white;
+        display: block;
+    }
+    .sidebar a:hover {
+        color: yellow;
+    }
