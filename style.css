@@ -62,11 +62,11 @@
         padding-top: 10px;
         z-index: 1;
         overflow-x: hidden;
-        list-style-type: none;
     }
     .sidebar ul {
         color: green;
         font-size: 30px;
+        list-style-type: none;
     }
     .sidebar a {
         padding: 5px 10px;
