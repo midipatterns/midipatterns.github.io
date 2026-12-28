@@ -52,31 +52,16 @@
 	.topbar ul li a.active {
 		background-color: #3C0182;
 	}
-    .sidebar {
-        height: 100%;
-        width: 10%;
-        position: fixed;
-        background-color: blue;
-        top: 0;
-        right: 0;
-        padding-top: 10px;
-        z-index: 1;
-        overflow-x: hidden;
-        overflow: hidden;
-        text-align: right;
+    .list {
+        list-style-type: none; 
     }
-    .sidebar ul {
+    .list ul {
         color: green;
-        font-size: 30px;
-        list-style-type: none;
     }
-    .sidebar a {
-        padding: 5px 10px;
-        text-decoration: none;
-        font-size: 20px;
+    .list li:hover {
+        font-style: italic;
+        color: blue
+    }
+    .list li {
         color: white;
-        display: block;
-    }
-    .sidebar a:hover {
-        color: yellow;
     }
