@@ -50,7 +50,7 @@
         font-style: italic;
 	}
 	.topbar ul li a.active {
-		background-color: #3C0182;
+		background-color: blue;
 	}
     .list {
         list-style-type: none; 
@@ -60,7 +60,7 @@
     }
     .list li:hover {
         font-style: italic;
-        color: blue
+        color: blue;
     }
     .list li {
         color: white;
