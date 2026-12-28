@@ -49,16 +49,14 @@
 		text-decoration: underline;
         font-style: italic;
 	}
-	.topbar ul li a.active {
-		background-color: blue;
-	}
-    .list {
-        list-style-type: none; 
-    }
     .list ul {
         color: green;
+        list-style-type: none; 
     }
-    .list li:hover {
+    .list li a {
+        color: white;
+    }
+    .list li a:hover {
         font-style: italic;
         color: blue;
     }
